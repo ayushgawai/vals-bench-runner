@@ -1,0 +1,56 @@
+# BBH-Basic: Reduced BIG-Bench Hard benchmark
+# Tests 6 core reasoning tasks
+name: bbh-basic
+version: "1.0.0"
+description: "6-task reasoning benchmark covering logic and understanding"
+metrics:
+  - token_f1
+  - contains
+threshold: 0.5
+tasks:
+  - id: bb1
+    category: logical_deduction
+    difficulty: hard
+    prompt: |
+      Alice, Bob, and Charlie are in a race.
+      Alice finished before Bob.
+      Charlie finished after Bob.
+      Who finished in the middle?
+    expected: "Bob"
+    metadata: {domain: logic}
+  - id: bb2
+    category: boolean_expressions
+    difficulty: medium
+    prompt: |
+      True AND False = ?
+    expected: "False"
+    metadata: {domain: logic}
+  - id: bb3
+    category: causal_judgment
+    difficulty: medium
+    prompt: |
+      A man walks into a bank. The bank's alarm triggers because the robber has a weapon.
+      Who caused the alarm to ring?
+    expected: "the robber"
+    metadata: {domain: commonsense}
+  - id: bb4
+    category: navigate
+    difficulty: medium
+    prompt: |
+      You face north. Turn right. Walk forward. Turn left. Walk forward. What direction are you facing?
+    expected: "east"
+    metadata: {domain: spatial}
+  - id: bb5
+    category: temporal_sequences
+    difficulty: medium
+    prompt: |
+      Monday comes before Tuesday. Wednesday comes after Tuesday. Which day is between Monday and Wednesday?
+    expected: "Tuesday"
+    metadata: {domain: reasoning}
+  - id: bb6
+    category: word_sorting
+    difficulty: easy
+    prompt: |
+      Sort these words alphabetically: zebra, apple, monkey
+    expected: "apple monkey zebra"
+    metadata: {domain: language}

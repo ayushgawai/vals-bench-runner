@@ -1,0 +1,3 @@
+"""vals-bench-runner: Distributed LLM evaluation runner."""
+
+__version__ = "0.1.0"

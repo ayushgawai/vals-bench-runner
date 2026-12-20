@@ -1,0 +1,70 @@
+# SimpleQA: Question answering benchmark
+# Tests factual correctness across multiple domains
+name: simpleqa
+version: "1.0.0"
+description: "Simple question answering benchmark with exact and fuzzy matching"
+metrics:
+  - token_f1
+  - fuzzy
+threshold: 0.5
+tasks:
+  - id: q1
+    category: arithmetic
+    difficulty: easy
+    prompt: "What is 25 times 4?"
+    expected: "100"
+    metadata: {domain: math}
+  - id: q2
+    category: arithmetic
+    difficulty: easy
+    prompt: "What is 17 plus 28?"
+    expected: "45"
+    metadata: {domain: math}
+  - id: q3
+    category: capitals
+    difficulty: easy
+    prompt: "What is the capital of France?"
+    expected: "Paris"
+    metadata: {domain: geography}
+  - id: q4
+    category: capitals
+    difficulty: easy
+    prompt: "What is the capital of Japan?"
+    expected: "Tokyo"
+    metadata: {domain: geography}
+  - id: q5
+    category: science
+    difficulty: medium
+    prompt: "What planet is known as the Red Planet?"
+    expected: "Mars"
+    metadata: {domain: astronomy}
+  - id: q6
+    category: language
+    difficulty: easy
+    prompt: "What is the opposite of 'hot'?"
+    expected: "cold"
+    metadata: {domain: vocabulary}
+  - id: q7
+    category: logic
+    difficulty: medium
+    prompt: "If all bloops are razzies and all razzies are lazzies, are all bloops definitely lazzies?"
+    expected: "yes"
+    metadata: {domain: syllogism}
+  - id: q8
+    category: history
+    difficulty: medium
+    prompt: "In what year did World War II end?"
+    expected: "1945"
+    metadata: {domain: history}
+  - id: q9
+    category: science
+    difficulty: medium
+    prompt: "What gas do plants absorb from the atmosphere?"
+    expected: "carbon dioxide"
+    metadata: {domain: biology}
+  - id: q10
+    category: general
+    difficulty: easy
+    prompt: "How many days are in a week?"
+    expected: "7"
+    metadata: {domain: general}
